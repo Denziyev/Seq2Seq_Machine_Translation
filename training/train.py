@@ -218,9 +218,7 @@ def main() -> None:
     if use_attention:
         attn_examples = collect_attention_examples(examples, num_plots=3)
         if attn_examples:
-            plot_multiple_attention_examples(
-                attn_examples, ATTENTION_PLOT_DIR, prefix=args.model_type
-            )
+            plot_multiple_attention_examples(attn_examples, ATTENTION_PLOT_DIR)
 
 
 if __name__ == "__main__":

@@ -1,9 +1,19 @@
 __pycache__/
 *.py[cod]
+*.pyo
 *.egg-info/
+.eggs/
+dist/
+build/
+
 .venv/
 venv/
+env/
+
+.idea/
+.vscode/
+*.swp
+.DS_Store
 
 data/raw/
 checkpoints/
-plots/

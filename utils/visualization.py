@@ -61,7 +61,7 @@ def plot_attention_heatmap(
 def plot_multiple_attention_examples(
     examples: List[dict],
     output_dir: Path,
-    prefix: str = "attn",
+    prefix: str = "attention",
 ) -> None:
     output_dir.mkdir(parents=True, exist_ok=True)
     for i, ex in enumerate(examples):
